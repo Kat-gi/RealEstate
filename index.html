@@ -1,111 +1,95 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style.css">
-    <link href="https://fonts.googleapis.com/css?family=Manrope:regular,500,600,700,800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css"/>    
-    <title>RealEstet</title>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <title>EngageGPT — сравнение доверия</title>
 </head>
 <body>
-<div class="wrapper">
+  <div class="wrapper">
     <header class="header">
-        <div class="header__container">
-            <a href="" class="header__logo">SmartSpace</a>
-            <nav class="header__menu menu">
-                <ul class="menu__list">
-                    <li class="menu__item">
-                        <a href="" class="menu__link">Home</a>
-                    </li>
-                    <li class="menu__item">
-                        <a href="" class="menu__link">About</a>
-                    </li>
-                    <li class="menu__item">
-                        <a href="" class="menu__link">Service</a>
-                    </li>
-                    <li class="menu__item">
-                        <a href="" class="menu__link">Portfolio</a>
-                    </li>
-                    <li class="menu__item">
-                        <a href="" class="menu__link">Blog</a>
-                    </li>
-                    <li class="menu__item">
-                        <a href="" class="menu__link">Contact</a>
-                    </li>
-                </ul>
-            </nav>
-        </div>
+      <div class="container header__container">
+        <div class="brand">EngageGPT</div>
+      </div>
     </header>
-    <main class="page">
-        <section class="page__main main-block">
-            <div class="main-block__container">
-                <div class="main-block__body">
-                    <div class="body-main-block__content">
-                        <div class="content-main-block__sub-title">RESIDENTIAL & OFFICE SPACES</div>
-                        <h1 class="content-main-block__title">Smart Living Style for Smart People</h1>
-                        <div class="content-main-block__text">Much did had call new drew that kept. Limits expect wonder law she. Now has you views woman noisy match money rooms.</div>
-                        <form action="#" class="content-main-block__form">
-                            <input placeholder="Enter Zipcode to search properties" type="text" class="form-main-block__input">
-                            <button type="submit" class="form-main-block__button">Search Now!</button>
-                        </form>
-                    </div>
-                    <div class="body-main-block__slider">
-                        <div class="swiper">
-                            <!-- Additional required wrapper -->
-                            <div class="swiper-wrapper">
-                              <!-- Slides -->
-                              <div class="swiper-slide">
-                                <img src="img/main/Slider/01.jpg" alt="Slider Image">
-                              </div>
-                              <div class="swiper-slide">
-                                <img src="img/main/Slider/02.jpg" alt="Slider Image">
-                              </div>
-                              <div class="swiper-slide">
-                                <img src="img/main/Slider/03.jpg" alt="Slider Image">
-                              </div>
-                              ...
-                            </div>
-                            <!-- If we need navigation buttons -->
-                            <div class="swiper-arrow">
-                                <div class="swiper-button-prev"></div>
-                                <div class="swiper-button-next"></div>
-                            </div>
-                          </div>
-                    </div>
-                </div>
-                <div class="main-block__partners">
-                    <div class="partners-main-block__label">Our Amazing Partners</div>
-                    <div class="partners-main-block__items">
-                        <div class="parners-main-block__item">
-                            <img src="../practice/img/main/Spon/V01.svg" alt="Sponsor">
-                        </div>
-                        <div class="parners-main-block__item">
-                            <img src="../practice/img/main/Spon/V02.svg" alt="Sponsor">
-                        </div>                        
-                        <div class="parners-main-block__item">
-                            <img src="../practice/img/main/Spon/V03.svg" alt="Sponsor">
-                        </div>
-                        <div class="parners-main-block__item">
-                            <img src="../practice/img/main/Spon/V04.svg" alt="Sponsor">
-                        </div>
-                        <div class="parners-main-block__item">
-                            <img src="../practice/img/main/Spon/V05.svg" alt="Sponsor">
-                        </div>
-                        <div class="parners-main-block__item">
-                            <img src="../practice/img/main/Spon/V06.svg" alt="Sponsor">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-    <footer class="footer">
 
-    </footer>
-</div>
-<script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
-<script src="js/script.js"></script>
+    <main class="page">
+      <section class="hero">
+        <div class="container hero__container">
+          <div class="hero__toggles" aria-label="Переключатели примеров">
+            <button id="toggle-off" class="pill-toggle" aria-pressed="false">
+              <span class="label">EngageGPT OFF</span>
+              <span class="dot" aria-hidden="true"></span>
+            </button>
+            <button id="toggle-on" class="pill-toggle is-on" aria-pressed="true">
+              <span class="label">EngageGPT ON</span>
+              <span class="dot" aria-hidden="true"></span>
+            </button>
+          </div>
+
+          <h1 class="hero__title">Кому вы <span class="accent">доверитесь</span> больше?</h1>
+
+          <div class="compare" role="list">
+            <article class="post-card is-off" role="listitem" aria-label="Пример поста без EngageGPT">
+              <header class="post-card__header">
+                <div class="avatar" aria-hidden="true"></div>
+                <div class="author">
+                  <div class="name">EngageGPT <span class="verified" title="Подтверждено">✓</span></div>
+                  <div class="handle">@EngageGPT_io</div>
+                </div>
+              </header>
+              <div class="post-card__body">
+                <p>Никто не воспринимает всерьёз, когда у поста 2 лайка.</p>
+                <p>Это меняется сегодня. ИИ‑активность делает ваши посты заслуживающими доверия сразу после публикации.</p>
+              </div>
+              <footer class="post-card__meta">
+                <span>9:57 AM · Aug 21, 2025</span>
+                <span class="dot-sep"></span>
+                <span>302 Views</span>
+              </footer>
+              <div class="post-card__engagement">
+                <span><strong>2</strong> Ретвита</span>
+                <span><strong>2</strong> Цитаты</span>
+                <span><strong>7</strong> Лайков</span>
+                <span><strong>1</strong> Закладка</span>
+              </div>
+            </article>
+
+            <article class="post-card is-on active" role="listitem" aria-label="Пример поста с EngageGPT">
+              <header class="post-card__header">
+                <div class="avatar" aria-hidden="true"></div>
+                <div class="author">
+                  <div class="name">EngageGPT <span class="verified" title="Подтверждено">✓</span></div>
+                  <div class="handle">@EngageGPT_io</div>
+                </div>
+              </header>
+              <div class="post-card__body">
+                <p>Никто не воспринимает всерьёз, когда у поста 2 лайка.</p>
+                <p>Это меняется сегодня. ИИ‑активность делает ваши посты заслуживающими доверия сразу после публикации.</p>
+              </div>
+              <footer class="post-card__meta">
+                <span>9:57 AM · Aug 21, 2025</span>
+                <span class="dot-sep"></span>
+                <span>20.6K Views</span>
+              </footer>
+              <div class="post-card__engagement">
+                <span><strong>46</strong> Ретвитов</span>
+                <span><strong>63</strong> Цитаты</span>
+                <span><strong>212</strong> Лайков</span>
+                <span><strong>35</strong> Закладок</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"></footer>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
